@@ -1,8 +1,8 @@
 # Atharva Usturge — Portfolio
 
 A single-page portfolio built from scratch with plain HTML, CSS, and JavaScript.
-No build step, no frameworks, no dependencies. Designed in the Swiss /
-International Typographic style: strict grid, bold type, one red accent.
+No build step and no frameworks. Pale grey and navy on white, one color per
+project, set in Mona Sans (loaded from Google Fonts).
 
 ## Files
 
@@ -10,7 +10,6 @@ International Typographic style: strict grid, bold type, one red accent.
 |------|------------|
 | `index.html` | All content and structure (About, Work, Résumé, Contact) |
 | `style.css`  | The full design system and responsive layout |
-| `main.js`    | Mobile nav, scroll-spy, smooth scroll, reveal-on-scroll |
 | `ticker.js`  | Live trading-bot ticker — self-contained module (see below) |
 | `ticker.config.example.js` | Template for the local config file |
 | `ticker.config.local.js` | **You create this.** Gitignored. Holds your API key. |

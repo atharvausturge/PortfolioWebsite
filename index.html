@@ -10,166 +10,173 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" />
+  <link rel="stylesheet" href="style.css?v=7" />
 </head>
 
 <body>
 <a class="skip" href="#work">Skip to projects</a>
 
 <header><div class="wrap">
-  <a class="au" href="#top">AU</a>
+  <a class="name" href="#top">Atharva Usturge</a>
   <nav aria-label="Primary">
-    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a><a class="keep" href="/freelance">Freelance</a>
-    <a class="nav-btn" href="AtharvaUsturge-ResumeCopy.pdf">Résumé</a>
+    <a href="#work">Projects</a><a href="#about">About</a><a href="/freelance">Freelance</a><a href="AtharvaUsturge-ResumeCopy.pdf">Résumé</a>
   </nav>
 </div></header>
 
 <main id="top">
-  <div class="band">
-    <section class="wrap hero">
-      <h1>Atharva<br>Usturge</h1>
-      <div class="side">
-        <p>I build software for finance, accessibility, and robots.</p>
-        <small>Quantitative Research Intern at Vise. Senior at Morris County School of Technology, NJ.</small>
-        <a class="btn-on" href="#work">See my work</a>
+  <section class="hero hero--work">
+    <div class="wrap">
+      <h1>I'm Atharva. I build software for finance, accessibility, and robots.</h1>
+      <p class="intro">I'm a quantitative research intern at Vise and a senior at Morris County School of Technology in New Jersey.</p>
+      <!-- Every piece links to its project below -->
+      <div class="desk">
+        <a class="d-tbc" href="#tbc"><img src="assets/tbc-site.jpg" alt="Teddy Bear Clinic, a nonprofit website"></a>
+        <a class="d-trading" href="#trading"><img src="assets/trading-discord.jpg" alt="Claude Trading Agent, a weekly plan posted to Discord"></a>
+        <a class="d-offrpath" href="#offrpath"><img src="assets/Offrpath.png" alt="Offrpath, interview practice for reviewing AI code"></a>
+        <a class="d-tavio" href="#tavio"><span class="phone"><img src="assets/tavio-screen.png" alt="Tavio, a restaurant finder for blind diners"></span></a>
+        <a class="d-isolytics" href="#isolytics"><span class="phone"><img src="assets/isolytics-screen.png" alt="Isolytics, a fitness app"></span></a>
       </div>
-    </section>
-  </div>
-
-  <!-- Project grid -->
-  <section class="grid" aria-label="Projects overview">
-    <a class="tile tile--big" href="#offrpath"><span class="k">Live now</span><div class="shot"><img src="assets/Offrpath.png" alt="Offrpath landing page"></div><div><h2>Offrpath</h2><p>Interview practice where you review code an AI wrote. Now in early access.</p></div></a>
-    <a class="tile" href="#trading"><div class="shot"><img src="assets/trading-discord.jpg" alt="Trading bot posting to Discord"></div><div><h2>Claude Trading Agent</h2><p>Runs itself weekly. +98.5% in a 2-year backtest.</p></div></a>
-    <a class="tile" href="#tavio"><div class="shot"><span class="phone"><img src="assets/tavio-screen.png" alt="Tavio app screen"></span></div><div><h2>Tavio</h2><p>Restaurant finder for blind diners. 4th in NJ.</p></div></a>
-    <a class="tile" href="#isolytics"><div class="shot"><span class="phone"><img src="assets/isolytics-screen.png" alt="Isolytics app on iOS"></span></div><div><h2>Isolytics</h2><p>One fitness app for iOS, Android, and web.</p></div></a>
-    <a class="tile" href="#tbc"><div class="shot"><img src="assets/tbc-site.jpg" alt="Teddy Bear Clinic website"></div><div><h2>Teddy Bear Clinic</h2><p>Nonprofit site. 750+ kids served.</p></div></a>
+    </div>
   </section>
 
-  <!-- Project details -->
-  <div class="wrap" id="work">
-    <div class="section-title"><h2>Projects</h2><span>Five projects, two live today</span></div>
-  </div>
-
-  <article class="project" id="offrpath">
-    <div class="project__shot"><img src="assets/Offrpath.png" alt="Offrpath landing page" loading="lazy"></div>
-    <div class="project__text">
-      <h3>Offrpath</h3>
-      <p class="project__line">Practice for the coding interview where the AI writes the code.</p>
-      <div class="facts"><span class="fact fact--live">Live, in progress</span><span class="fact">EdTech</span><span class="fact">AI</span></div>
-      <div><h4>Problem</h4><p>Coding interviews are shifting from writing code to judging it. An AI can write a working function in seconds, but some of what it writes is buggy or unsafe, and the skill being tested is knowing which.</p></div>
-      <div><h4>What it does</h4><p>You review simulated pull requests from an AI assistant and flag lines as bugs, edge cases, security holes, performance issues, or readability problems. It shows what you caught and missed, line by line, and later PRs target your weak spots. A second mode, Trust or Reject, asks whether to accept, reject, or modify the AI's code.</p></div>
-      <p class="stack">Next.js, React, Supabase (Postgres), Vercel</p>
-      <div class="links"><a class="btn btn--solid" href="https://offrpath.com" target="_blank" rel="noopener">Test it now ↗</a></div>
-    </div>
-  </article>
-
-  <article class="project" id="trading">
-    <div class="project__shot"><img src="assets/trading-discord.jpg" alt="Trade execution and P&amp;L update posted to Discord" loading="lazy"></div>
-    <div class="project__text">
-      <h3>Claude Trading Agent</h3>
-      <p class="project__line">A swing-trading bot that runs unattended on GitHub Actions. No server.</p>
-      <div class="facts"><span class="fact">+98.5% in a 2-year backtest</span><span class="fact">254 stocks screened weekly</span><span class="fact">FinTech</span></div>
-      <div><h4>Problem</h4><p>Swing trading needs constant screening, sentiment reading, and disciplined execution, which is easy to do inconsistently by hand.</p></div>
-      <div><h4>What it does</h4><p>Scans 254 large-cap stocks every week for trend and dip signals, layers in news and social sentiment, then places risk-managed orders on Alpaca and posts P&amp;L to Discord.</p></div>
-      <p class="stack">Python, pandas, alpaca-py, Groq (Llama 3.3 70B), Claude, GitHub Actions, Discord webhooks</p>
-      <div class="links"><a class="btn" href="https://github.com/atharvausturge/ClaudeTradingAgent" target="_blank" rel="noopener">GitHub repository ↗</a></div>
-    </div>
-  </article>
-
-  <article class="project" id="tavio">
-    <div class="project__shot"><span class="phone"><img src="assets/tavio-screen.png" alt="Tavio app showing nearby restaurants" loading="lazy"></span></div>
-    <div class="project__text">
-      <h3>Tavio</h3>
-      <p class="project__line">Restaurant discovery that works for blind and visually impaired diners.</p>
-      <div class="facts"><span class="fact">4th statewide, NJ TSA</span><span class="fact">Accessibility</span><span class="fact">REST API</span></div>
-      <div><h4>Problem</h4><p>Finding a restaurant that fits your needs is hard when you can't scan a menu by sight.</p></div>
-      <div><h4>What it does</h4><p>Finds nearby places through Google Places, adds travel time from Google Routes, and returns the top three matches for a user's cuisine, dietary, allergen, spice, price, and travel-time preferences.</p></div>
-      <p class="stack">FastAPI, PostgreSQL, SQLAlchemy, Pydantic, Google Places and Routes APIs</p>
-      <div class="links"><a class="btn" href="https://github.com/atharvausturge/Tavio-Backend" target="_blank" rel="noopener">GitHub repository ↗</a></div>
-    </div>
-  </article>
-
-  <article class="project" id="isolytics">
-    <div class="project__shot"><span class="phone"><img src="assets/isolytics-screen.png" alt="Isolytics home screen on iOS" loading="lazy"></span></div>
-    <div class="project__text">
-      <h3>Isolytics</h3>
-      <p class="project__line">Lifts, meals, runs, and progress photos in one app.</p>
-      <div class="facts"><span class="fact">iOS, Android, web</span><span class="fact">Team project</span><span class="fact">Mobile</span></div>
-      <div><h4>What it does</h4><p>One Expo and React Native codebase that tracks body fat, lifts, meals with macros, GPS cardio runs, and dated progress photos, with a Gemini-powered chat for fitness questions. History works offline.</p></div>
-      <p class="stack">TypeScript, React Native, Expo, Supabase, Gemini API</p>
-      <div class="links"><a class="btn" href="https://github.com/ayaang12/isolytics" target="_blank" rel="noopener">GitHub repository ↗</a></div>
-    </div>
-  </article>
-
-  <article class="project" id="tbc">
-    <div class="project__shot"><img src="assets/tbc-site.jpg" alt="Teddy Bear Clinic website" loading="lazy"></div>
-    <div class="project__text">
-      <h3>Teddy Bear Clinic</h3>
-      <p class="project__line">The public site for a Morris County nonprofit that makes kids less afraid of doctors.</p>
-      <div class="facts"><span class="fact fact--live">Live</span><span class="fact">750+ kids served</span><span class="fact">Nonprofit</span></div>
-      <div><h4>What it does</h4><p>Children bring stuffed animals to a free event for pretend check-ups with real healthcare workers. The site handles registration for the 2027 clinic, the mission and team, volunteer and sponsor pages, and a gallery of past events.</p></div>
-      <div><h4>Why Flask</h4><p>The site is mostly read-only with one sign-up flow, so server-rendered templates keep hosting simple and leave no build step for volunteers to maintain.</p></div>
-      <p class="stack">Python, Flask, Jinja, HTML, CSS, JavaScript</p>
-      <div class="links"><a class="btn btn--solid" href="https://theteddybearclinic.org" target="_blank" rel="noopener">Visit live site ↗</a></div>
-    </div>
-  </article>
-
-  <!-- Experience, recognition, skills -->
-  <div class="wrap" id="experience">
-    <div class="section-title"><h2>Experience</h2><span>Work, awards, and tools</span></div>
-    <div class="three">
-      <div>
-        <h3>Work</h3>
-        <ul class="list">
-          <li><b>Quantitative Research Intern, Vise</b><span>Now</span><p>Research for a portfolio-management platform used by independent financial advisors.</p></li>
-          <li><b>Lead Programmer, FRC Team 8588</b><span>Robotics</span><p>Control systems, sensor integration, and motion planning for competition robots.</p></li>
-          <li><b>Academy of Computer &amp; Information Sciences</b><span>Morris County School of Technology</span><p>With dual-enrollment courses at County College of Morris.</p></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Recognition</h3>
-        <ul class="list">
-          <li><span class="res">Finalist</span><b>International Computer Science Competition</b></li>
-          <li><span class="res">4th</span><b>NJ TSA Software Development</b><span>Statewide, with Tavio</span></li>
-          <li><span class="res">Top 20</span><b>Garden State CTF</b></li>
-          <li><span class="res">Top 20</span><b>picoCTF</b></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Skills</h3>
-        <p class="label">Languages</p>
-        <ul class="chips"><li>Python</li><li>Java</li><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>R</li><li>HTML</li><li>CSS</li></ul>
-        <p class="label">Tools and frameworks</p>
-        <ul class="chips"><li>FastAPI</li><li>Flask</li><li>React</li><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li><li>GitHub Actions</li><li>WPILib</li><li>Git</li><li>Linux</li></ul>
-      </div>
-    </div>
-  </div>
-
-  <section class="wrap about" id="about">
-    <h2>About</h2>
+  <section class="wrap section record" id="experience">
     <div>
-      <p>I'm a senior in the Academy of Computer &amp; Information Sciences at Morris County School of Technology, with dual-enrollment courses at County College of Morris. I work most in Python and Java, and I'm drawn to the infrastructure that makes software dependable: automation, clean APIs, and systems that keep running without supervision.</p>
+      <h2>Experience</h2>
+      <ul>
+        <li><h3>Quantitative Research Intern, Vise</h3><p>Current. Research for a portfolio-management platform used by independent financial advisors.</p></li>
+        <li><h3>Lead Programmer, FRC Team 8588</h3><p>Control systems, sensor integration, and motion planning for competition robots.</p></li>
+        <li><h3>Academy of Computer &amp; Information Sciences</h3><p>Morris County School of Technology, with dual-enrollment courses at County College of Morris.</p></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Recognition</h2>
+      <ul class="awards">
+        <li><strong>Finalist</strong><span>International Computer Science Competition</span></li>
+        <li><strong>4th</strong><span>NJ TSA Software Development, statewide, with Tavio</span></li>
+        <li><strong>Top 20</strong><span>Garden State CTF, a cybersecurity contest</span></li>
+        <li><strong>Top 20</strong><span>picoCTF, a cybersecurity contest</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap section" id="work">
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <article class="project project--wide" id="offrpath">
+        <div class="stage sky"><img src="assets/Offrpath.png" alt="Offrpath homepage: AI wrote it. Would you sign it?" loading="lazy"></div>
+        <div class="project__text">
+          <div>
+            <h3>Offrpath</h3>
+            <p class="project__line">Practice for the coding interview where the AI writes the code. You read what it wrote, catch the mistakes, and decide what to trust.</p>
+            <p class="proof">Live, in early access</p>
+            <div class="links"><a class="btn" href="https://offrpath.com" target="_blank" rel="noopener">Visit offrpath.com</a></div>
+          </div>
+          <details open>
+            <summary>How it works</summary>
+            <p>Coding interviews are shifting from writing code to judging it. An AI can write a working function in seconds, but some of what it writes is buggy or unsafe, and the skill being tested is knowing which.</p>
+            <p>You review simulated pull requests from an AI assistant and flag lines as bugs, edge cases, security holes, performance issues, or readability problems. It shows what you caught and missed, line by line, and later PRs target your weak spots. A second mode, Trust or Reject, asks whether to accept, reject, or modify the AI's code.</p>
+            <p><b>Built with</b> Next.js, React, Supabase (Postgres), Vercel</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="project project--7" id="trading">
+        <div class="stage mint"><img src="assets/trading-discord.jpg" alt="Weekly trading plan posted to Discord" loading="lazy"></div>
+        <div class="project__text">
+          <h3>Claude Trading Agent</h3>
+          <p class="project__line">A bot that picks stocks, manages its own risk, and runs every week without anyone watching it.</p>
+          <p class="proof">+98.5% in a 2-year backtest</p>
+          <div class="links"><a class="btn" href="https://github.com/atharvausturge/ClaudeTradingAgent" target="_blank" rel="noopener">View code on GitHub</a></div>
+          <details>
+            <summary>How it works</summary>
+            <p>Swing trading needs constant screening, sentiment reading, and disciplined execution, which is easy to do inconsistently by hand.</p>
+            <p>The bot scans 254 large-cap stocks every week for trend and dip signals, layers in news and social sentiment, then places risk-managed orders on Alpaca and posts P&amp;L to Discord. It runs on GitHub Actions, with no server.</p>
+            <p><b>Built with</b> Python, pandas, alpaca-py, Groq (Llama 3.3 70B), Claude, GitHub Actions, Discord webhooks</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="project project--5" id="tavio">
+        <div class="stage coral"><span class="phone"><img src="assets/tavio-screen.png" alt="Tavio app showing nearby restaurants" loading="lazy"></span></div>
+        <div class="project__text">
+          <h3>Tavio</h3>
+          <p class="project__line">A restaurant finder that works for blind and visually impaired diners.</p>
+          <p class="proof">4th in New Jersey, TSA Software Development</p>
+          <div class="links"><a class="btn" href="https://github.com/atharvausturge/Tavio-Backend" target="_blank" rel="noopener">View code on GitHub</a></div>
+          <details>
+            <summary>How it works</summary>
+            <p>Finding a restaurant that fits your needs is hard when you can't scan a menu by sight.</p>
+            <p>Tavio finds nearby places through Google Places, adds travel time from Google Routes, and returns the top three matches for a user's cuisine, dietary, allergen, spice, price, and travel-time preferences.</p>
+            <p><b>Built with</b> FastAPI, PostgreSQL, SQLAlchemy, Pydantic, Google Places and Routes APIs</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="project project--5" id="isolytics">
+        <div class="stage lilac"><span class="phone"><img src="assets/isolytics-screen.png" alt="Isolytics home screen on iOS" loading="lazy"></span></div>
+        <div class="project__text">
+          <h3>Isolytics</h3>
+          <p class="project__line">Lifts, meals, runs, and progress photos in one fitness app for iPhone, Android, and the web.</p>
+          <p class="proof">Built with a team</p>
+          <div class="links"><a class="btn" href="https://github.com/ayaang12/isolytics" target="_blank" rel="noopener">View code on GitHub</a></div>
+          <details>
+            <summary>How it works</summary>
+            <p>One Expo and React Native codebase tracks body fat, lifts, meals with macros, GPS cardio runs, and dated progress photos, with a Gemini-powered chat for fitness questions. History works offline.</p>
+            <p><b>Built with</b> TypeScript, React Native, Expo, Supabase, Gemini API</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="project project--7" id="tbc">
+        <div class="stage blue"><img src="assets/tbc-site.jpg" alt="Teddy Bear Clinic website" loading="lazy"></div>
+        <div class="project__text">
+          <h3>Teddy Bear Clinic</h3>
+          <p class="project__line">The website for a Morris County nonprofit that makes kids less afraid of doctors.</p>
+          <p class="proof">Live, for a clinic that has served 750+ kids</p>
+          <div class="links"><a class="btn" href="https://theteddybearclinic.org" target="_blank" rel="noopener">Visit theteddybearclinic.org</a></div>
+          <details>
+            <summary>How it works</summary>
+            <p>Children bring stuffed animals to a free event for pretend check-ups with real healthcare workers. The site handles registration for the 2027 clinic, the mission and team, volunteer and sponsor pages, and a gallery of past events.</p>
+            <p>It's mostly read-only with one sign-up flow, so server-rendered templates keep hosting simple and leave no build step for volunteers to maintain.</p>
+            <p><b>Built with</b> Python, Flask, Jinja, HTML, CSS, JavaScript</p>
+          </details>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="wrap section about" id="about">
+    <div>
+      <h2>About me</h2>
+      <p>I work most in Python and Java, and I'm drawn to the infrastructure that makes software dependable: automation, clean APIs, and systems that keep running without supervision.</p>
       <p>My goal is a career in financial technology, where careful engineering meets real financial decisions. That's why I'm a quantitative research intern at Vise, and why I built the trading agent. The full-stack and accessibility projects taught me how to ship reliable software end to end.</p>
+    </div>
+    <div class="skills">
+      <h2>Skills</h2>
+      <p><b>Languages:</b> Python, Java, C++, JavaScript, TypeScript, R, HTML, CSS</p>
+      <p><b>Tools:</b> FastAPI, Flask, React, Next.js, Supabase, PostgreSQL, GitHub Actions, WPILib, Git, Linux</p>
     </div>
   </section>
 </main>
 
-<footer class="band" id="contact">
+<footer id="contact">
   <div class="wrap contact">
     <h2>Let's talk.</h2>
-    <div class="row">
-      <a class="email" href="mailto:atharva.usturge@gmail.com">atharva.usturge@gmail.com</a>
-      <div class="others">
-        <a href="AtharvaUsturge-ResumeCopy.pdf"><span>Résumé (PDF)</span><span>↓</span></a>
-        <a href="https://github.com/atharvausturge" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a>
-        <a href="https://www.linkedin.com/in/atharva-usturge-a80535349/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>
-        <a href="/freelance"><span>Freelance websites</span><span>→</span></a>
-      </div>
+    <a class="email" href="mailto:atharva.usturge@gmail.com">atharva.usturge@gmail.com</a>
+    <div class="others">
+      <a href="AtharvaUsturge-ResumeCopy.pdf">Résumé (PDF)</a>
+      <a href="https://github.com/atharvausturge" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/atharva-usturge-a80535349/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="/freelance">Freelance websites</a>
     </div>
-    <p class="foot">Atharva Usturge, Mt. Olive, New Jersey.</p>
+    <p class="foot">Atharva Usturge, Mt. Olive, New Jersey</p>
   </div>
 </footer>
-<script src="main.js?v=4"></script>
 </body>
 
 </html>
