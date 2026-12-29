@@ -131,6 +131,7 @@ details pre { margin: 12px 0 0; background: var(--ink); color: var(--paper); pad
   .hero, .contact .row { grid-template-columns: 1fr; }
   .grid { grid-template-columns: 1fr 1fr; }
   .tile--big { grid-column: span 2; grid-row: auto; border-right: 0; border-bottom: 1px solid var(--ink); }
+  .tile--big .shot { padding: 48px 0 24px; } /* keeps the "Live now" badge clear of the screenshot */
   .tile:nth-child(2), .tile:nth-child(4) { border-right: 1px solid var(--ink); }
   .tile:nth-child(3) { border-right: 0; }
   .tile:nth-child(3) { border-bottom: 1px solid var(--ink); }
